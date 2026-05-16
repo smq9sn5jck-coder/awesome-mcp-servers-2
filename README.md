@@ -460,6 +460,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CAKM](https://github.com/sanyambassi/thales-cdsp-cakm-mcp-server) - MCP server for Thales CDSP CAKM integration, enabling secure key management, cryptographic operations, and compliance monitoring through AI assistants for Ms SQL and Oracle Databases.
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CRDP](https://github.com/sanyambassi/thales-cdsp-crdp-mcp-server) - MCP server for Thales CipherTrust Manager RestFul Data Protection service.
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CSM](https://github.com/sanyambassi/thales-cdsp-csm-mcp-server) - MCP server for Thales CipherTrust Secrets Management
+- [CausalLayer / FaultKey](https://github.com/smq9sn5jck-coder/causallayer-mcp) - Deterministic AI-liability attribution MCP server. Returns a signed, Bitcoin-anchored `CausalCertificateV1` (Ed25519 + OpenTimestamps) proving who pays (vendor / deployer / user) when an AI incident occurs. Closed-form causal scoring — no LLMs, no probabilistic output. Independently verifiable with only Node's built-in crypto. Maps to APRA CPS 230, EU AI Act, ISO 42001. Free public demo: `npx -y mcp-remote https://causallayer-mcp-demo.zykm9qkk7j.workers.dev/mcp`.
 
 <br />
 
